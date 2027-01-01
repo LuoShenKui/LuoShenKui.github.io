@@ -1,5 +1,5 @@
-// 详细注释版 Service Worker：预缓存 + 运行时缓存
-const CACHE_NAME = 'site-cache-v2';
+// 预缓存核心资源，仅在网络不可用时回退
+const CACHE_NAME = 'site-cache-v3';
 const PRECACHE_ASSETS = [
   '/',
   // 关键 CSS（根据主题配置 libs.css）
@@ -22,27 +22,19 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.map((key) => (key === CACHE_NAME ? null : caches.delete(key)))))
+    Promise.all([caches.delete('site-cache-v2'), self.clients.claim()])
   );
-  self.clients.claim();
 });
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
-  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== self.location.origin) return;
+  const path = url.pathname === '/index.html' ? '/' : url.pathname;
+  if (!PRECACHE_ASSETS.includes(path) && req.mode !== 'navigate') return;
 
-  event.respondWith(
-    caches.match(req).then((cached) => {
-      if (cached) return cached;
-      return fetch(req).then((res) => {
-        if (!res || res.status !== 200 || (res.type !== 'basic' && res.type !== 'cors')) return res;
-        const accept = req.headers.get('Accept') || '';
-        if (!accept.includes('text/html')) {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
-        }
-        return res;
-      }).catch(() => caches.match('/index.html'));
-    })
-  );
+  event.respondWith(fetch(req, { cache: req.mode === 'navigate' ? 'no-cache' : 'default' }).catch(async () => {
+    const cache = await caches.open(CACHE_NAME);
+    return cache.match(PRECACHE_ASSETS.includes(path) ? path : '/');
+  }));
 });
