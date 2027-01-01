@@ -2,8 +2,6 @@
 <html lang="zh-CN">
 
 
-    
-
             <head>
                 <meta charset="utf-8">
                 <meta name="keywords" content="标签: 2026年, 洛神葵 博客 DBA MySQL">
@@ -17,10 +15,20 @@
                 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
                 <meta name="referrer" content="no-referrer-when-downgrade">
                 <meta name="baidu-site-verification" content="codeva-Y5QQ0jEtFy">
+                <script>
+                    // async 脚本也会延迟 load，非关键服务在页面加载完成后再请求。
+                    function loadAfterPage(src) {
+                        window.addEventListener('load', function () {
+                            const script = document.createElement('script');
+                            script.src = src;
+                            document.head.appendChild(script);
+                        }, { once: true });
+                    }
+                </script>
                 <!-- Global site tag (gtag.js) - Google Analytics -->
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-V6BFC2YBSW"></script>
 <script>
+    loadAfterPage('https://www.googletagmanager.com/gtag/js?id=G-V6BFC2YBSW');
     window.dataLayer = window.dataLayer || [];
     function gtag() {
         dataLayer.push(arguments);
@@ -576,7 +584,7 @@
             <div class="description center-align">
                 
                     <span id="jinrishici-sentence"></span>
-                    <script async src="https://sdk.jinrishici.com/v2/browser/jinrishici.js"></script>
+                    <script>loadAfterPage('https://sdk.jinrishici.com/v2/browser/jinrishici.js');</script>
                 
             </div>
 
@@ -646,64 +654,10 @@
                 </a>
                 
                 
-                <a href="/tags/MySQL/" title="MySQL: 8">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="MySQL" style="background-color: #FEF9E7;">MySQL
-                        <span class="tag-length">8</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/help-topic/" title="help_topic: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="help_topic" style="background-color: #F8F9F9;">help_topic
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/substring-index/" title="substring_index: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="substring_index" style="background-color: #82E0AA;">substring_index
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/date-sub/" title="date_sub: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="date_sub" style="background-color: #D7BDE2;">date_sub
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/datediff/" title="datediff: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="datediff" style="background-color: #A3E4D7;">datediff
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BD%AC%E5%88%97%E6%93%8D%E4%BD%9C/" title="字符串转列操作: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="字符串转列操作" style="background-color: #85C1E9;">字符串转列操作
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
                 <a href="/tags/%E6%97%A5%E5%BF%97/" title="日志: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            data-tagname="日志" style="background-color: #F8C471;">日志
+                            data-tagname="日志" style="background-color: #FEF9E7;">日志
                         <span class="tag-length">1</span>
                     </span>
                 </a>
@@ -712,7 +666,61 @@
                 <a href="/tags/%E6%9B%B4%E6%96%B0/" title="更新: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            data-tagname="更新" style="background-color: #F9E79F;">更新
+                            data-tagname="更新" style="background-color: #F8F9F9;">更新
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/MySQL/" title="MySQL: 8">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="MySQL" style="background-color: #82E0AA;">MySQL
+                        <span class="tag-length">8</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/help-topic/" title="help_topic: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="help_topic" style="background-color: #D7BDE2;">help_topic
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/substring-index/" title="substring_index: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="substring_index" style="background-color: #A3E4D7;">substring_index
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/date-sub/" title="date_sub: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="date_sub" style="background-color: #85C1E9;">date_sub
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/datediff/" title="datediff: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="datediff" style="background-color: #F8C471;">datediff
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BD%AC%E5%88%97%E6%93%8D%E4%BD%9C/" title="字符串转列操作: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="字符串转列操作" style="background-color: #F9E79F;">字符串转列操作
                         <span class="tag-length">1</span>
                     </span>
                 </a>
@@ -731,6 +739,24 @@
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
                             data-tagname="遍历文件夹" style="background-color: #D7BDE2;">遍历文件夹
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/%E6%B0%B4%E5%B9%B3%E5%88%86%E8%A1%A8/" title="水平分表: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="水平分表" style="background-color: #D7BDE2;">水平分表
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/%E5%AD%98%E5%82%A8%E8%BF%87%E7%A8%8B/" title="存储过程: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="存储过程" style="background-color: #85C1E9;">存储过程
                         <span class="tag-length">1</span>
                     </span>
                 </a>
@@ -763,24 +789,6 @@
                 </a>
                 
                 
-                <a href="/tags/%E6%B0%B4%E5%B9%B3%E5%88%86%E8%A1%A8/" title="水平分表: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="水平分表" style="background-color: #D7BDE2;">水平分表
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E5%AD%98%E5%82%A8%E8%BF%87%E7%A8%8B/" title="存储过程: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="存储过程" style="background-color: #85C1E9;">存储过程
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
                 <a href="/tags/%E7%89%B9%E6%AE%8A%E6%9F%A5%E8%AF%A2/" title="特殊查询: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
@@ -808,29 +816,11 @@
                 </a>
                 
                 
-                <a href="/tags/IP/" title="IP: 1">
+                <a href="/tags/%E8%A1%A8%E5%AE%9A%E4%B9%89/" title="表定义: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            data-tagname="IP" style="background-color: #E8F8F5;">IP
+                            data-tagname="表定义" style="background-color: #85C1E9;">表定义
                         <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E9%9A%8F%E7%AC%94/" title="随笔: 10">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="随笔" style="background-color: #FFF;">随笔
-                        <span class="tag-length">10</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E5%B8%86%E8%BD%AF/" title="帆软: 3">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="帆软" style="background-color: #E8F8F5;">帆软
-                        <span class="tag-length">3</span>
                     </span>
                 </a>
                 
@@ -844,11 +834,38 @@
                 </a>
                 
                 
+                <a href="/tags/%E5%B8%86%E8%BD%AF/" title="帆软: 3">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="帆软" style="background-color: #E8F8F5;">帆软
+                        <span class="tag-length">3</span>
+                    </span>
+                </a>
+                
+                
                 <a href="/tags/excel/" title="excel: 2">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
                             data-tagname="excel" style="background-color: #D5F5E3;">excel
                         <span class="tag-length">2</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/DATE-SUB/" title="DATE_SUB: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="DATE_SUB" style="background-color: #E8F8F5;">DATE_SUB
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/TIMESTAMPDIFF/" title="TIMESTAMPDIFF: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="TIMESTAMPDIFF" style="background-color: #FEF9E7;">TIMESTAMPDIFF
+                        <span class="tag-length">1</span>
                     </span>
                 </a>
                 
@@ -871,29 +888,20 @@
                 </a>
                 
                 
-                <a href="/tags/%E8%A1%A8%E5%AE%9A%E4%B9%89/" title="表定义: 1">
+                <a href="/tags/IP/" title="IP: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            data-tagname="表定义" style="background-color: #85C1E9;">表定义
+                            data-tagname="IP" style="background-color: #E8F8F5;">IP
                         <span class="tag-length">1</span>
                     </span>
                 </a>
                 
                 
-                <a href="/tags/DATE-SUB/" title="DATE_SUB: 1">
+                <a href="/tags/%E9%9A%8F%E7%AC%94/" title="随笔: 10">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            data-tagname="DATE_SUB" style="background-color: #E8F8F5;">DATE_SUB
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/TIMESTAMPDIFF/" title="TIMESTAMPDIFF: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="TIMESTAMPDIFF" style="background-color: #FEF9E7;">TIMESTAMPDIFF
-                        <span class="tag-length">1</span>
+                            data-tagname="随笔" style="background-color: #FFF;">随笔
+                        <span class="tag-length">10</span>
                     </span>
                 </a>
                 
@@ -952,6 +960,24 @@
                 </a>
                 
                 
+                <a href="/tags/%E6%97%85%E6%B8%B8/" title="旅游: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="旅游" style="background-color: #F9E79F;">旅游
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/%E4%BA%91%E5%8D%97/" title="云南: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="云南" style="background-color: #FFF;">云南
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
                 <a href="/tags/2024%E5%B9%B4/" title="2024年: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
@@ -970,10 +996,28 @@
                 </a>
                 
                 
-                <a href="/tags/collation/" title="collation: 1">
+                <a href="/tags/DBA/" title="DBA: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            data-tagname="collation" style="background-color: #F9E79F;">collation
+                            data-tagname="DBA" style="background-color: #D5F5E3;">DBA
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/PG16/" title="PG16: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="PG16" style="background-color: #F8C471;">PG16
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/%E6%8F%92%E4%BB%B6/" title="插件: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="插件" style="background-color: #F8F9F9;">插件
                         <span class="tag-length">1</span>
                     </span>
                 </a>
@@ -983,6 +1027,15 @@
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
                             data-tagname="MacBookAir" style="background-color: #E8F8F5;">MacBookAir
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/%E5%8E%A8%E8%89%BA/" title="厨艺: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="厨艺" style="background-color: #FEF9E7;">厨艺
                         <span class="tag-length">1</span>
                     </span>
                 </a>
@@ -1001,42 +1054,6 @@
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
                             data-tagname="体验" style="background-color: #F8C471;">体验
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/DBA/" title="DBA: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="DBA" style="background-color: #D5F5E3;">DBA
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E5%8E%A8%E8%89%BA/" title="厨艺: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="厨艺" style="background-color: #FEF9E7;">厨艺
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E6%97%85%E6%B8%B8/" title="旅游: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="旅游" style="background-color: #F9E79F;">旅游
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E4%BA%91%E5%8D%97/" title="云南: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="云南" style="background-color: #FFF;">云南
                         <span class="tag-length">1</span>
                     </span>
                 </a>
@@ -1078,51 +1095,6 @@
                 </a>
                 
                 
-                <a href="/tags/PG17/" title="PG17: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="PG17" style="background-color: #F9E79F;">PG17
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/2025%E5%B9%B4/" title="2025年: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="2025年" style="background-color: #FFF;">2025年
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E4%B8%83%E9%9F%B3%E6%A1%A5%E7%A7%91%E6%8A%80%E6%A0%91/" title="七音桥科技树: 2">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="七音桥科技树" style="background-color: #F9E79F;">七音桥科技树
-                        <span class="tag-length">2</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/LongAudio/" title="LongAudio: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="LongAudio" style="background-color: #F5EEF8;">LongAudio
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/APP/" title="APP: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="APP" style="background-color: #FFF;">APP
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
                 <a href="/tags/IDE/" title="IDE: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
@@ -1150,28 +1122,64 @@
                 </a>
                 
                 
+                <a href="/tags/PG17/" title="PG17: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="PG17" style="background-color: #F9E79F;">PG17
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/collation/" title="collation: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="collation" style="background-color: #F9E79F;">collation
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/LongAudio/" title="LongAudio: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="LongAudio" style="background-color: #F5EEF8;">LongAudio
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/APP/" title="APP: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="APP" style="background-color: #FFF;">APP
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/2025%E5%B9%B4/" title="2025年: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="2025年" style="background-color: #FFF;">2025年
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
+                <a href="/tags/%E4%B8%83%E9%9F%B3%E6%A1%A5%E7%A7%91%E6%8A%80%E6%A0%91/" title="七音桥科技树: 2">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            data-tagname="七音桥科技树" style="background-color: #F9E79F;">七音桥科技树
+                        <span class="tag-length">2</span>
+                    </span>
+                </a>
+                
+                
                 <a href="/tags/2026%E5%B9%B4/" title="2026年: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-active "
                             data-tagname="2026年" style="background-color: #FEF9E7;">2026年
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/PG16/" title="PG16: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="PG16" style="background-color: #F8C471;">PG16
-                        <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/tags/%E6%8F%92%E4%BB%B6/" title="插件: 1">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            data-tagname="插件" style="background-color: #F8F9F9;">插件
                         <span class="tag-length">1</span>
                     </span>
                 </a>
@@ -1559,28 +1567,13 @@ $(function () {
 
 <script>
     var _hmt = _hmt || [];
-    (function () {
-        var hm = document.createElement("script");
-        hm.src = "https://hm.baidu.com/hm.js?01563f044fe766ff6ec1346b9b0479b5";
-        var s = document.getElementsByTagName("script")[0];
-        s.parentNode.insertBefore(hm, s);
-    })();
+    loadAfterPage('https://hm.baidu.com/hm.js?01563f044fe766ff6ec1346b9b0479b5');
 </script>
 
                                             <!-- Baidu Push -->
 
 <script>
-    (function () {
-        var bp = document.createElement('script');
-        var curProtocol = window.location.protocol.split(':')[0];
-        if (curProtocol === 'https') {
-            bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
-        } else {
-            bp.src = 'http://push.zhanzhang.baidu.com/push.js';
-        }
-        var s = document.getElementsByTagName("script")[0];
-        s.parentNode.insertBefore(bp, s);
-    })();
+    loadAfterPage('https://zz.bdstatic.com/linksubmit/push.js');
 </script>
 
                                                 
@@ -1589,8 +1582,7 @@ $(function () {
                                                         async="async"></script>
                                                     
                                                         
-                                                            <script async
-                                                                src="/libs/others/busuanzi.pure.mini.js"></script>
+                                                            <script>loadAfterPage('/libs/others/busuanzi.pure.mini.js');</script>
                                                             
 
                                                                 <script type="text/javascript">

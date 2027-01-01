@@ -2,8 +2,6 @@
 <html lang="zh-CN">
 
 
-    
-
             <head>
                 <meta charset="utf-8">
                 <meta name="keywords" content="postgresql 常用插件, 洛神葵 博客 DBA MySQL">
@@ -17,10 +15,20 @@
                 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
                 <meta name="referrer" content="no-referrer-when-downgrade">
                 <meta name="baidu-site-verification" content="codeva-Y5QQ0jEtFy">
+                <script>
+                    // async 脚本也会延迟 load，非关键服务在页面加载完成后再请求。
+                    function loadAfterPage(src) {
+                        window.addEventListener('load', function () {
+                            const script = document.createElement('script');
+                            script.src = src;
+                            document.head.appendChild(script);
+                        }, { once: true });
+                    }
+                </script>
                 <!-- Global site tag (gtag.js) - Google Analytics -->
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-V6BFC2YBSW"></script>
 <script>
+    loadAfterPage('https://www.googletagmanager.com/gtag/js?id=G-V6BFC2YBSW');
     window.dataLayer = window.dataLayer || [];
     function gtag() {
         dataLayer.push(arguments);
@@ -1624,28 +1632,13 @@ $(function () {
 
 <script>
     var _hmt = _hmt || [];
-    (function () {
-        var hm = document.createElement("script");
-        hm.src = "https://hm.baidu.com/hm.js?01563f044fe766ff6ec1346b9b0479b5";
-        var s = document.getElementsByTagName("script")[0];
-        s.parentNode.insertBefore(hm, s);
-    })();
+    loadAfterPage('https://hm.baidu.com/hm.js?01563f044fe766ff6ec1346b9b0479b5');
 </script>
 
                                             <!-- Baidu Push -->
 
 <script>
-    (function () {
-        var bp = document.createElement('script');
-        var curProtocol = window.location.protocol.split(':')[0];
-        if (curProtocol === 'https') {
-            bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
-        } else {
-            bp.src = 'http://push.zhanzhang.baidu.com/push.js';
-        }
-        var s = document.getElementsByTagName("script")[0];
-        s.parentNode.insertBefore(bp, s);
-    })();
+    loadAfterPage('https://zz.bdstatic.com/linksubmit/push.js');
 </script>
 
                                                 
@@ -1654,8 +1647,7 @@ $(function () {
                                                         async="async"></script>
                                                     
                                                         
-                                                            <script async
-                                                                src="/libs/others/busuanzi.pure.mini.js"></script>
+                                                            <script>loadAfterPage('/libs/others/busuanzi.pure.mini.js');</script>
                                                             
 
                                                                 <script type="text/javascript">

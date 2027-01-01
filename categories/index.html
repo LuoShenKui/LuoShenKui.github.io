@@ -2,8 +2,6 @@
 <html lang="zh-CN">
 
 
-    
-
             <head>
                 <meta charset="utf-8">
                 <meta name="keywords" content="分类, 洛神葵 博客 DBA MySQL">
@@ -17,10 +15,20 @@
                 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
                 <meta name="referrer" content="no-referrer-when-downgrade">
                 <meta name="baidu-site-verification" content="codeva-Y5QQ0jEtFy">
+                <script>
+                    // async 脚本也会延迟 load，非关键服务在页面加载完成后再请求。
+                    function loadAfterPage(src) {
+                        window.addEventListener('load', function () {
+                            const script = document.createElement('script');
+                            script.src = src;
+                            document.head.appendChild(script);
+                        }, { once: true });
+                    }
+                </script>
                 <!-- Global site tag (gtag.js) - Google Analytics -->
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-V6BFC2YBSW"></script>
 <script>
+    loadAfterPage('https://www.googletagmanager.com/gtag/js?id=G-V6BFC2YBSW');
     window.dataLayer = window.dataLayer || [];
     function gtag() {
         dataLayer.push(arguments);
@@ -576,7 +584,7 @@
             <div class="description center-align">
                 
                     <span id="jinrishici-sentence"></span>
-                    <script async src="https://sdk.jinrishici.com/v2/browser/jinrishici.js"></script>
+                    <script>loadAfterPage('https://sdk.jinrishici.com/v2/browser/jinrishici.js');</script>
                 
             </div>
 
@@ -647,20 +655,20 @@
                 </a>
                 
                 
-                <a href="/categories/%E9%9A%8F%E7%AC%94/" title="随笔: 1">
+                <a href="/categories/%E4%BA%A7%E5%93%81%E4%BD%93%E9%AA%8C/" title="产品体验: 2">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            style="background-color: #FEF9E7;">随笔
-                        <span class="tag-length">1</span>
+                            style="background-color: #FEF9E7;">产品体验
+                        <span class="tag-length">2</span>
                     </span>
                 </a>
                 
                 
-                <a href="/categories/%E4%BA%A7%E5%93%81%E4%BD%93%E9%AA%8C/" title="产品体验: 2">
+                <a href="/categories/%E9%9A%8F%E7%AC%94/" title="随笔: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            style="background-color: #F8F9F9;">产品体验
-                        <span class="tag-length">2</span>
+                            style="background-color: #F8F9F9;">随笔
+                        <span class="tag-length">1</span>
                     </span>
                 </a>
                 
@@ -683,20 +691,29 @@
                 </a>
                 
                 
+                <a href="/categories/%E6%97%85%E6%B8%B8/" title="旅游: 1">
+                    <span class="chip center-align waves-effect waves-light
+                             chip-default "
+                            style="background-color: #A3E4D7;">旅游
+                        <span class="tag-length">1</span>
+                    </span>
+                </a>
+                
+                
                 <a href="/categories/%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/" title="年度总结: 3">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            style="background-color: #A3E4D7;">年度总结
+                            style="background-color: #85C1E9;">年度总结
                         <span class="tag-length">3</span>
                     </span>
                 </a>
                 
                 
-                <a href="/categories/AI/" title="AI: 3">
+                <a href="/categories/PostgresSQL/" title="PostgresSQL: 2">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            style="background-color: #85C1E9;">AI
-                        <span class="tag-length">3</span>
+                            style="background-color: #F8C471;">PostgresSQL
+                        <span class="tag-length">2</span>
                     </span>
                 </a>
                 
@@ -704,17 +721,17 @@
                 <a href="/categories/%E5%8E%A8%E8%89%BA/" title="厨艺: 1">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            style="background-color: #F8C471;">厨艺
+                            style="background-color: #F9E79F;">厨艺
                         <span class="tag-length">1</span>
                     </span>
                 </a>
                 
                 
-                <a href="/categories/%E6%97%85%E6%B8%B8/" title="旅游: 1">
+                <a href="/categories/AI/" title="AI: 3">
                     <span class="chip center-align waves-effect waves-light
                              chip-default "
-                            style="background-color: #F9E79F;">旅游
-                        <span class="tag-length">1</span>
+                            style="background-color: #A3E4D7;">AI
+                        <span class="tag-length">3</span>
                     </span>
                 </a>
                 
@@ -724,15 +741,6 @@
                              chip-default "
                             style="background-color: #F9EBEA;">经济学
                         <span class="tag-length">1</span>
-                    </span>
-                </a>
-                
-                
-                <a href="/categories/PostgresSQL/" title="PostgresSQL: 2">
-                    <span class="chip center-align waves-effect waves-light
-                             chip-default "
-                            style="background-color: #F9EBEA;">PostgresSQL
-                        <span class="tag-length">2</span>
                     </span>
                 </a>
                 
@@ -779,7 +787,7 @@
                     color: '#3C4858'
                 }
             },
-            indicator: [{"name":"建站","max":11},{"name":"MySQL","max":11},{"name":"python","max":11},{"name":"小说","max":11},{"name":"随笔","max":11},{"name":"产品体验","max":11},{"name":"帆软","max":11},{"name":"常识","max":11},{"name":"年度总结","max":11},{"name":"AI","max":11},{"name":"厨艺","max":11},{"name":"旅游","max":11},{"name":"经济学","max":11},{"name":"PostgresSQL","max":11}],
+            indicator: [{"name":"建站","max":11},{"name":"MySQL","max":11},{"name":"python","max":11},{"name":"小说","max":11},{"name":"产品体验","max":11},{"name":"随笔","max":11},{"name":"帆软","max":11},{"name":"常识","max":11},{"name":"旅游","max":11},{"name":"年度总结","max":11},{"name":"PostgresSQL","max":11},{"name":"厨艺","max":11},{"name":"AI","max":11},{"name":"经济学","max":11}],
             nameGap: 5,
             center: ['50%','55%'],
             radius: '66%'
@@ -790,7 +798,7 @@
             itemStyle: {normal: {areaStyle: {type: 'default'}}},
             data : [
                 {
-                    value : [3,10,4,1,1,2,1,8,3,3,1,1,1,2],
+                    value : [3,10,4,1,2,1,1,8,1,3,2,1,3,1],
                     name : '文章分类数量'
                 }
             ]
@@ -1139,28 +1147,13 @@ $(function () {
 
 <script>
     var _hmt = _hmt || [];
-    (function () {
-        var hm = document.createElement("script");
-        hm.src = "https://hm.baidu.com/hm.js?01563f044fe766ff6ec1346b9b0479b5";
-        var s = document.getElementsByTagName("script")[0];
-        s.parentNode.insertBefore(hm, s);
-    })();
+    loadAfterPage('https://hm.baidu.com/hm.js?01563f044fe766ff6ec1346b9b0479b5');
 </script>
 
                                             <!-- Baidu Push -->
 
 <script>
-    (function () {
-        var bp = document.createElement('script');
-        var curProtocol = window.location.protocol.split(':')[0];
-        if (curProtocol === 'https') {
-            bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
-        } else {
-            bp.src = 'http://push.zhanzhang.baidu.com/push.js';
-        }
-        var s = document.getElementsByTagName("script")[0];
-        s.parentNode.insertBefore(bp, s);
-    })();
+    loadAfterPage('https://zz.bdstatic.com/linksubmit/push.js');
 </script>
 
                                                 
@@ -1169,8 +1162,7 @@ $(function () {
                                                         async="async"></script>
                                                     
                                                         
-                                                            <script async
-                                                                src="/libs/others/busuanzi.pure.mini.js"></script>
+                                                            <script>loadAfterPage('/libs/others/busuanzi.pure.mini.js');</script>
                                                             
 
                                                                 <script type="text/javascript">
