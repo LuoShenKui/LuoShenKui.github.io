@@ -7,10 +7,27 @@
   <id>https://luoshenkui.com/</id>
   <link href="https://luoshenkui.com/" rel="alternate"/>
   <link href="https://luoshenkui.com/atom.xml" rel="self"/>
-  <rights>All rights reserved 2026, 洛神葵</rights>
+  <rights>All rights reserved 2027, 洛神葵</rights>
   <subtitle>洛神葵的博客</subtitle>
   <title>洛神葵的博客</title>
-  <updated>2025-12-29T22:38:44.135Z</updated>
+  <updated>2027-01-01T10:25:49.387Z</updated>
+  <entry>
+    <author>
+      <name>洛神葵</name>
+    </author>
+    <category term="年度总结" scheme="https://luoshenkui.com/categories/%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/"/>
+    <category term="年度总结" scheme="https://luoshenkui.com/tags/%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/"/>
+    <category term="七音桥科技树" scheme="https://luoshenkui.com/tags/%E4%B8%83%E9%9F%B3%E6%A1%A5%E7%A7%91%E6%8A%80%E6%A0%91/"/>
+    <category term="2026年" scheme="https://luoshenkui.com/tags/2026%E5%B9%B4/"/>
+    <id>https://luoshenkui.com/archives/8a93z5f3.html</id>
+    <link href="https://luoshenkui.com/archives/8a93z5f3.html"/>
+    <published>2027-01-01T08:37:22.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="前言"><a href="#前言" class="headerlink"]]>
+    </summary>
+    <title>2026年度总结</title>
+    <updated>2027-01-01T10:25:49.387Z</updated>
+  </entry>
   <entry>
     <author>
       <name>洛神葵</name>
@@ -26,7 +43,7 @@
       <![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>深夜睡不着，今年的年度总结也就在这里提前写了！这一年内心平静如水，收入为0，想明白了很多事。但是磕磕绊绊的，年终终于成立了公司，<a]]>
     </summary>
     <title>2025年度总结</title>
-    <updated>2025-12-29T22:38:44.135Z</updated>
+    <updated>2027-01-01T08:38:16.156Z</updated>
   </entry>
   <entry>
     <author>
@@ -340,21 +357,5 @@
     </summary>
     <title>常识5：你是一个纳税人！</title>
     <updated>2025-05-25T18:15:36.614Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>洛神葵</name>
-    </author>
-    <category term="常识" scheme="https://luoshenkui.com/categories/%E5%B8%B8%E8%AF%86/"/>
-    <category term="随笔" scheme="https://luoshenkui.com/tags/%E9%9A%8F%E7%AC%94/"/>
-    <category term="常识" scheme="https://luoshenkui.com/tags/%E5%B8%B8%E8%AF%86/"/>
-    <id>https://luoshenkui.com/archives/206a87e4.html</id>
-    <link href="https://luoshenkui.com/archives/206a87e4.html"/>
-    <published>2024-04-12T04:00:00.000Z</published>
-    <summary>
-      <![CDATA[<p>​	今天要介绍的是]]>
-    </summary>
-    <title>常识4：不买不用 禁忌不明的药物！</title>
-    <updated>2025-05-25T18:15:49.399Z</updated>
   </entry>
 </feed>
