@@ -103,6 +103,7 @@ blockquote {
 pre {
     padding: 1.5rem 1.5rem 1.5rem 3.3rem !important; 
     margin: 1rem 0 !important; 
+    color: #e8eaf6;
     background: #272822;
     overflow: auto; 
     border-radius: 0.35rem; 
