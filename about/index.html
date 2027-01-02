@@ -64,7 +64,9 @@
                     <link rel="stylesheet" type="text/css"
                         href="/css/my.css">
 
+                    
                     <script src="/libs/jquery/jquery.min.js"></script>
+                    
             <meta name="generator" content="Hexo 8.1.1">
 <style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
 <link rel="alternate" href="/atom.xml" title="洛神葵的博客" type="application/atom+xml">
@@ -605,7 +607,7 @@
 <script>
     // 每天切换 banner 图.  Switch banner image every day.
     var bannerUrl = "/medias/banner/" + new Date().getDay() + '.jpg';
-    $('.bg-cover').css('background-image', 'url(' + bannerUrl + ')');
+    document.querySelector('.bg-cover').style.backgroundImage = 'url(' + bannerUrl + ')';
 </script>
 
 
@@ -847,7 +849,7 @@
                 type: 'pie',
                 radius: '50%',
                 color: ['#6772e5', '#ff9e0f', '#fa755a', '#3ecf8e', '#82d3f4', '#ab47bc', '#525f7f', '#f51c47', '#26A69A'],
-                data: [{"name":"建站","value":3},{"name":"MySQL","value":10},{"name":"python","value":4},{"name":"小说","value":1},{"name":"产品体验","value":2},{"name":"随笔","value":1},{"name":"帆软","value":1},{"name":"常识","value":8},{"name":"旅游","value":1},{"name":"年度总结","value":3},{"name":"PostgresSQL","value":2},{"name":"厨艺","value":1},{"name":"AI","value":3},{"name":"经济学","value":1}],
+                data: [{"name":"建站","value":3},{"name":"MySQL","value":10},{"name":"python","value":4},{"name":"小说","value":1},{"name":"随笔","value":1},{"name":"产品体验","value":2},{"name":"帆软","value":1},{"name":"常识","value":8},{"name":"旅游","value":1},{"name":"年度总结","value":3},{"name":"PostgresSQL","value":2},{"name":"厨艺","value":1},{"name":"AI","value":3},{"name":"经济学","value":1}],
                 itemStyle: {
                     emphasis: {
                         shadowBlur: 10,
@@ -1026,18 +1028,6 @@
             
             
             
-            <a href="/tags/%E6%97%A5%E5%BF%97/">
-                <span class="chip center-align waves-effect waves-light chip-default">日志</span>
-            </a>
-            
-            
-            
-            <a href="/tags/%E6%9B%B4%E6%96%B0/">
-                <span class="chip center-align waves-effect waves-light chip-default">更新</span>
-            </a>
-            
-            
-            
             
             
             <a href="/tags/help-topic/">
@@ -1070,14 +1060,14 @@
             
             
             
-            <a href="/tags/python/">
-                <span class="chip center-align waves-effect waves-light chip-default">python</span>
+            <a href="/tags/%E6%97%A5%E5%BF%97/">
+                <span class="chip center-align waves-effect waves-light chip-default">日志</span>
             </a>
             
             
             
-            <a href="/tags/%E9%81%8D%E5%8E%86%E6%96%87%E4%BB%B6%E5%A4%B9/">
-                <span class="chip center-align waves-effect waves-light chip-default">遍历文件夹</span>
+            <a href="/tags/%E6%9B%B4%E6%96%B0/">
+                <span class="chip center-align waves-effect waves-light chip-default">更新</span>
             </a>
             
             
@@ -1090,6 +1080,18 @@
             
             <a href="/tags/%E5%AD%98%E5%82%A8%E8%BF%87%E7%A8%8B/">
                 <span class="chip center-align waves-effect waves-light chip-default">存储过程</span>
+            </a>
+            
+            
+            
+            <a href="/tags/python/">
+                <span class="chip center-align waves-effect waves-light chip-default">python</span>
+            </a>
+            
+            
+            
+            <a href="/tags/%E9%81%8D%E5%8E%86%E6%96%87%E4%BB%B6%E5%A4%B9/">
+                <span class="chip center-align waves-effect waves-light chip-default">遍历文件夹</span>
             </a>
             
             
@@ -1108,12 +1110,6 @@
             
             <a href="/tags/%E5%B0%8F%E8%AF%B4/">
                 <span class="chip center-align waves-effect waves-light chip-default">小说</span>
-            </a>
-            
-            
-            
-            <a href="/tags/%E7%89%B9%E6%AE%8A%E6%9F%A5%E8%AF%A2/">
-                <span class="chip center-align waves-effect waves-light chip-default">特殊查询</span>
             </a>
             
             
@@ -1158,6 +1154,18 @@
             
             
             
+            <a href="/tags/IP/">
+                <span class="chip center-align waves-effect waves-light chip-default">IP</span>
+            </a>
+            
+            
+            
+            <a href="/tags/%E9%9A%8F%E7%AC%94/">
+                <span class="chip center-align waves-effect waves-light chip-default">随笔</span>
+            </a>
+            
+            
+            
             <a href="/tags/win11/">
                 <span class="chip center-align waves-effect waves-light chip-default">win11</span>
             </a>
@@ -1170,14 +1178,8 @@
             
             
             
-            <a href="/tags/IP/">
-                <span class="chip center-align waves-effect waves-light chip-default">IP</span>
-            </a>
-            
-            
-            
-            <a href="/tags/%E9%9A%8F%E7%AC%94/">
-                <span class="chip center-align waves-effect waves-light chip-default">随笔</span>
+            <a href="/tags/%E7%89%B9%E6%AE%8A%E6%9F%A5%E8%AF%A2/">
+                <span class="chip center-align waves-effect waves-light chip-default">特殊查询</span>
             </a>
             
             
@@ -1194,26 +1196,14 @@
             
             
             
-            <a href="/tags/%E5%B8%B8%E8%AF%86/">
-                <span class="chip center-align waves-effect waves-light chip-default">常识</span>
-            </a>
-            
-            
-            
             <a href="/tags/polarDB/">
                 <span class="chip center-align waves-effect waves-light chip-default">polarDB</span>
             </a>
             
             
             
-            <a href="/tags/%E7%BB%B4%E6%8A%A4/">
-                <span class="chip center-align waves-effect waves-light chip-default">维护</span>
-            </a>
-            
-            
-            
-            <a href="/tags/%E5%91%BD%E4%BB%A4/">
-                <span class="chip center-align waves-effect waves-light chip-default">命令</span>
+            <a href="/tags/%E5%B8%B8%E8%AF%86/">
+                <span class="chip center-align waves-effect waves-light chip-default">常识</span>
             </a>
             
             
@@ -1242,12 +1232,6 @@
             
             
             
-            <a href="/tags/DBA/">
-                <span class="chip center-align waves-effect waves-light chip-default">DBA</span>
-            </a>
-            
-            
-            
             <a href="/tags/PG16/">
                 <span class="chip center-align waves-effect waves-light chip-default">PG16</span>
             </a>
@@ -1260,8 +1244,26 @@
             
             
             
-            <a href="/tags/MacBookAir/">
-                <span class="chip center-align waves-effect waves-light chip-default">MacBookAir</span>
+            <a href="/tags/DBA/">
+                <span class="chip center-align waves-effect waves-light chip-default">DBA</span>
+            </a>
+            
+            
+            
+            <a href="/tags/%E7%BB%B4%E6%8A%A4/">
+                <span class="chip center-align waves-effect waves-light chip-default">维护</span>
+            </a>
+            
+            
+            
+            <a href="/tags/collation/">
+                <span class="chip center-align waves-effect waves-light chip-default">collation</span>
+            </a>
+            
+            
+            
+            <a href="/tags/%E5%91%BD%E4%BB%A4/">
+                <span class="chip center-align waves-effect waves-light chip-default">命令</span>
             </a>
             
             
@@ -1284,26 +1286,8 @@
             
             
             
-            <a href="/tags/%E7%BB%8F%E6%B5%8E%E5%AD%A6/">
-                <span class="chip center-align waves-effect waves-light chip-default">经济学</span>
-            </a>
-            
-            
-            
-            <a href="/tags/%E7%AB%9E%E4%BA%89%E5%8A%9B/">
-                <span class="chip center-align waves-effect waves-light chip-default">竞争力</span>
-            </a>
-            
-            
-            
-            <a href="/tags/%E5%8F%8D%E8%AE%A1%E5%88%92%E6%80%A7%E6%8A%A5%E5%BA%9F/">
-                <span class="chip center-align waves-effect waves-light chip-default">反计划性报废</span>
-            </a>
-            
-            
-            
-            <a href="/tags/AI%E8%BE%85%E5%8A%A9/">
-                <span class="chip center-align waves-effect waves-light chip-default">AI辅助</span>
+            <a href="/tags/MacBookAir/">
+                <span class="chip center-align waves-effect waves-light chip-default">MacBookAir</span>
             </a>
             
             
@@ -1332,12 +1316,6 @@
             
             
             
-            <a href="/tags/collation/">
-                <span class="chip center-align waves-effect waves-light chip-default">collation</span>
-            </a>
-            
-            
-            
             <a href="/tags/LongAudio/">
                 <span class="chip center-align waves-effect waves-light chip-default">LongAudio</span>
             </a>
@@ -1350,8 +1328,8 @@
             
             
             
-            <a href="/tags/2025%E5%B9%B4/">
-                <span class="chip center-align waves-effect waves-light chip-default">2025年</span>
+            <a href="/tags/2026%E5%B9%B4/">
+                <span class="chip center-align waves-effect waves-light chip-default">2026年</span>
             </a>
             
             
@@ -1362,8 +1340,32 @@
             
             
             
-            <a href="/tags/2026%E5%B9%B4/">
-                <span class="chip center-align waves-effect waves-light chip-default">2026年</span>
+            <a href="/tags/2025%E5%B9%B4/">
+                <span class="chip center-align waves-effect waves-light chip-default">2025年</span>
+            </a>
+            
+            
+            
+            <a href="/tags/%E7%BB%8F%E6%B5%8E%E5%AD%A6/">
+                <span class="chip center-align waves-effect waves-light chip-default">经济学</span>
+            </a>
+            
+            
+            
+            <a href="/tags/%E7%AB%9E%E4%BA%89%E5%8A%9B/">
+                <span class="chip center-align waves-effect waves-light chip-default">竞争力</span>
+            </a>
+            
+            
+            
+            <a href="/tags/%E5%8F%8D%E8%AE%A1%E5%88%92%E6%80%A7%E6%8A%A5%E5%BA%9F/">
+                <span class="chip center-align waves-effect waves-light chip-default">反计划性报废</span>
+            </a>
+            
+            
+            
+            <a href="/tags/AI%E8%BE%85%E5%8A%A9/">
+                <span class="chip center-align waves-effect waves-light chip-default">AI辅助</span>
             </a>
             
             
@@ -1420,92 +1422,9 @@
 </main>
 
 
+                        
+
                             <footer class="page-footer bg-color">
-    
-        <button type="button" id="load-music" class="btn-floating" aria-label="加载音乐播放器"
-        style="position:fixed;bottom:12px;left:12px;z-index:1000;background:#42b983">
-    <i class="fas fa-music"></i>
-</button>
-<style>
-    .aplayer .aplayer-lrc p {
-        
-        display: none;
-        
-        font-size: 12px;
-        font-weight: 700;
-        line-height: 16px !important;
-    }
-
-    .aplayer .aplayer-lrc p.aplayer-lrc-current {
-        
-        display: none;
-        
-        font-size: 15px;
-        color: #42b983;
-    }
-
-    
-    .aplayer.aplayer-fixed.aplayer-narrow .aplayer-body {
-        left: -66px !important;
-    }
-
-    .aplayer.aplayer-fixed.aplayer-narrow .aplayer-body:hover {
-        left: 0px !important;
-    }
-
-    
-</style>
-<div class="">
-    
-    <div class="row">
-        <meting-js class="col l8 offset-l2 m10 offset-m1 s12"
-                   server="netease"
-                   type="playlist"
-                   id="503838841"
-                   fixed='true'
-                   autoplay='false'
-                   theme='#42b983'
-                   loop='all'
-                   order='random'
-                   preload='none'
-                   volume='0.7'
-                   list-folded='true'
-        >
-        </meting-js>
-    </div>
-</div>
-
-<script>
-    document.getElementById('load-music').onclick = async function () {
-        this.disabled = true;
-        this.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
-        function loadScript(src) {
-            return new Promise((resolve, reject) => {
-                const script = document.createElement('script');
-                script.src = src;
-                script.onload = resolve;
-                script.onerror = reject;
-                document.head.appendChild(script);
-            });
-        }
-        try {
-            if (!window.APlayer) {
-                const css = document.createElement('link');
-                css.rel = 'stylesheet';
-                css.href = '/libs/aplayer/APlayer.min.css';
-                document.head.appendChild(css);
-                await loadScript('/libs/aplayer/APlayer.min.js');
-            }
-            await loadScript('https://cdn.jsdelivr.net/npm/meting@2/dist/Meting.min.js');
-            this.remove();
-        } catch {
-            this.disabled = false;
-            this.title = '音乐加载失败，点击重试';
-            this.innerHTML = '<i class="fas fa-redo"></i>';
-        }
-    };
-</script>
-
     
     <div class="container row center-align" style="margin-bottom: 15px !important;">
         <div class="col s12 m8 l8 copy-right">
@@ -1529,13 +1448,13 @@
             
             <span id="busuanzi_container_site_pv" style="display:none"></span>
                 |&nbsp;<i class="far fa-eye"></i>&nbsp;总访问量:&nbsp;<span id="busuanzi_value_site_pv"
-                    class="white-color"></span>&nbsp;次
+                    class="white-color">—</span>&nbsp;次
             
             
             
             <span id="busuanzi_container_site_uv" style="display:none"> </span>
                 |&nbsp;<i class="fas fa-users"></i>&nbsp;总访问人数:&nbsp;<span id="busuanzi_value_site_uv"
-                    class="white-color"></span>&nbsp;人
+                    class="white-color">—</span>&nbsp;人
             
             
             <br>
@@ -1643,6 +1562,10 @@ $(function () {
         $.ajax({
             url: path,
             dataType: "xml",
+            error: function () {
+                document.getElementById(content_id).textContent = '搜索加载失败，请重新打开搜索重试';
+                bindSearch();
+            },
             success: function (xmlResponse) {
                 // get the contents from search data
                 var datas = $("entry", xmlResponse).map(function () {
@@ -1720,11 +1643,18 @@ $(function () {
                     str += "</ul>";
                     $resultContent.innerHTML = str;
                 });
+                $input.dispatchEvent(new Event('input'));
             }
         });
     };
 
-    searchFunc('/search.xml', 'searchInput', 'searchResult');
+    function bindSearch() {
+        document.getElementById('searchInput').addEventListener('focus', function () {
+            document.getElementById('searchResult').textContent = '正在加载搜索…';
+            searchFunc('/search.xml', 'searchInput', 'searchResult');
+        }, { once: true });
+    }
+    bindSearch();
 });
 </script>
 
